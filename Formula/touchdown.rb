@@ -1,29 +1,29 @@
 class Touchdown < Formula
   desc "Coding agent for your terminal that codes, tests and fixes until it works"
   homepage "https://github.com/deepvariance/touchdown"
-  version "0.12.0"
+  version "0.13.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/deepvariance/touchdown/releases/download/v0.12.0/touchdown-darwin-arm64.tar.gz"
-      sha256 "d071bbf481519f29f8a24e8f5a7559413b2a1ed2ba78c2b6aad1f2eed5a1def1"
+      url "https://github.com/deepvariance/touchdown/releases/download/v0.13.0/touchdown-darwin-arm64.tar.gz"
+      sha256 "ea10bc875ffde52288b4157758a21eec5efe0db38a53cf37fc20e0939cdffe5e"
     end
     on_intel do
-      url "https://github.com/deepvariance/touchdown/releases/download/v0.12.0/touchdown-darwin-x64.tar.gz"
-      sha256 "ecf794046371bc6efb990991e1dac0abe2515d80f588e5197cb2c0855466a01f"
+      url "https://github.com/deepvariance/touchdown/releases/download/v0.13.0/touchdown-darwin-x64.tar.gz"
+      sha256 "3868f6272790a0b6fba0586b548aca82918bea2a888e49612d1c6eb1decf6707"
     end
   end
 
   on_linux do
     depends_on "bubblewrap"
     on_arm do
-      url "https://github.com/deepvariance/touchdown/releases/download/v0.12.0/touchdown-linux-arm64.tar.gz"
-      sha256 "7de3eaa1a3eafef7f26ad7fd883a186c65909775a4780b57353a2586322c42c3"
+      url "https://github.com/deepvariance/touchdown/releases/download/v0.13.0/touchdown-linux-arm64.tar.gz"
+      sha256 "4d27e48ab29e5417b492e1ac43180be1cee0304c2ca7a5c0caea03b5cf079a12"
     end
     on_intel do
-      url "https://github.com/deepvariance/touchdown/releases/download/v0.12.0/touchdown-linux-x64.tar.gz"
-      sha256 "8eeb2266f378394cca8229998a6b8aa7873a2323d567696f9bd2c9c83c705d2b"
+      url "https://github.com/deepvariance/touchdown/releases/download/v0.13.0/touchdown-linux-x64.tar.gz"
+      sha256 "e558ec0b8bfa87b38d15212737c8ea5c1a84581cbd9bee375d8eacb449a3c7d5"
     end
   end
 
